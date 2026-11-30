@@ -92,7 +92,7 @@ f:SetScript("OnEvent", function(_, ev)
   if DB().name and DB().name ~= "" then C_Timer.After(2, WriteMacro) end
 end)
 
--- options page under Neutze's Pantry (Options > AddOns > Neutze's Pantry > Neutze's Stable)
+-- options page under Neutze's (Options > AddOns > Neutze's > Neutze's Stable)
 local BF = NeutzePantry
 local function FieldOpts()
   return {
