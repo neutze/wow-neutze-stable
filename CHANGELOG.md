@@ -1,6 +1,8 @@
 # Changelog
 
 ## v0.1.0 — 2026-11-30
+- The old "Mount" macro is no longer renamed.
+- For WoW Forever only: the TOC lists Interface 16001 (Classic Era's 11509 is gone).
 - Sits in the **Neutze's** group and category in the AddOns list, and its page under the one **Neutze's** options entry (Options > AddOns > Neutze's).
 - NPstMount looks the mount up by name when you click it. It no longer uses an ID saved in the macro, which could go stale and summon a different mount.
 - The mount field is no longer repeated in Pantry's panel. Its page under Neutze's is the place for it.
