@@ -9,5 +9,7 @@
 ## Dependencies: NeutzePantry
 ## SavedVariablesPerCharacter: NeutzeStableDB
 ## X-Part-Of: Neutze's
+## X-Website: https://github.com/neutze/wow-neutze-stable
+## X-License: MIT
 
 NeutzeStable.lua
