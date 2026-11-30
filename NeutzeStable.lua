@@ -51,7 +51,6 @@ local function WriteMacro()
   local m = FindMount(DB().name)
   if not m then return nil end
   if InCombatLockdown() then NS.pending = true; return "Will update the macro after combat." end
-  NeutzePantry.RenameMacro("Mount", MACRO, function(b) return b:find("C_MountJournal.SummonByID", 1, true) end, true)
   local idx = GetMacroIndexByName(MACRO)
   if idx and idx > 0 then
     EditMacro(idx, MACRO, Icon(m), Body(m))

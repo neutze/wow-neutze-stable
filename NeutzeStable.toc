@@ -1,4 +1,4 @@
-## Interface: 16001, 11509
+## Interface: 16001
 ## Title: Neutze's Stable
 ## Notes: Type the mount you want on this character; it writes a character macro "Mount" that summons it (and dismounts). /stable
 ## Author: neutze
