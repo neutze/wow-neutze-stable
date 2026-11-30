@@ -15,7 +15,7 @@ Type the mount for this character: `/stable Swift Palomino`, or use Options > Ad
 ## Install
 CurseForge app, or download `NeutzeStable-v0.0.1.zip` from [Releases](https://github.com/neutze/wow-neutze-stable/releases) into `World of Warcraft/_forever_/Interface/AddOns/`.
 
-Part of the **Neutze's** suite: [Pantry](https://github.com/neutze/wow-neutze-pantry) · [Companion](https://github.com/neutze/wow-neutze-companion) · [Macros](https://github.com/neutze/wow-neutze-macros)
+Part of the **Neutze's** suite: [Pantry](https://github.com/neutze/wow-neutze-pantry) · [Companion](https://github.com/neutze/wow-neutze-companion)
 
 ## License
 MIT
