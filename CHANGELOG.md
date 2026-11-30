@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## v0.1.0 — 2026-11-30
+- Sits in the **Neutze's** group and category in the AddOns list, and its page under the one **Neutze's** options entry (Options > AddOns > Neutze's).
 - NPstMount looks the mount up by name when you click it. It no longer uses an ID saved in the macro, which could go stale and summon a different mount.
-- The mount field is no longer repeated in Pantry's panel. Its page under Neutze's Pantry is the place for it.
+- The mount field is no longer repeated in Pantry's panel. Its page under Neutze's is the place for it.
 - The NPstMount macro now shows the mount's own icon instead of "?".
 - The character macro is now called **NPstMount** (NP + module code, like the Pantry macros). Your old "Mount" macro is renamed on login and stays on your bars.
 - Now requires Neutze's Pantry. The options page moved under Options > AddOns > Neutze's Pantry.
