@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Neutze's Stable
+## Notes: Type the mount you want on this character; it writes a character macro "NPstMount" that summons it (and dismounts). /stable
+## Author: neutze
+## Version: 0.2.0
+## IconTexture: Interface\AddOns\NeutzeStable\icon
+## Category: Neutze's
+## Group: NeutzePantry
+## Dependencies: NeutzePantry
+## SavedVariablesPerCharacter: NeutzeStableDB
+## X-Part-Of: Neutze's
+## X-Website: https://github.com/neutze/wow-neutze-stable
+## X-License: MIT
+
+Locales.lua
+NeutzeStable.lua
