@@ -1,6 +1,8 @@
 -- Neutze's Stable: one mount per character, kept in a character macro called "NPstMount" (was "Mount" before 0.0.2).
 NeutzeStable = NeutzeStable or {}
 local NS = NeutzeStable
+local _, ns = ...
+local L = ns.L
 local PREFIX = "|cff66ccffNeutze's Stable|r: "
 local MACRO = "NPstMount"          -- NP + module code, like the Pantry macros
 
@@ -50,27 +52,27 @@ local function Icon(m) return m.icon or 134400 end
 local function WriteMacro()
   local m = FindMount(DB().name)
   if not m then return nil end
-  if InCombatLockdown() then NS.pending = true; return "Will update the macro after combat." end
+  if InCombatLockdown() then NS.pending = true; return L["Will update the macro after combat."] end
   local idx = GetMacroIndexByName(MACRO)
   if idx and idx > 0 then
     EditMacro(idx, MACRO, Icon(m), Body(m))
-    return "Macro |cffffd200NPstMount|r updated."
+    return L["Macro |cffffd200NPstMount|r updated."]
   end
   -- just try: the client knows its own cap (Forever allows 30 per character; MAX_CHARACTER_MACROS can say 18)
   local ok, made = pcall(CreateMacro, MACRO, Icon(m), Body(m), true)
   if not ok or not made or made == 0 then
-    return "|cffff5555Character macro tab is full|r - free a slot, then press Enter again."
+    return L["|cffff5555Character macro tab is full|r - free a slot, then press Enter again."]
   end
-  return "Macro |cffffd200NPstMount|r created on the character tab - drag it to your bar."
+  return L["Macro |cffffd200NPstMount|r created on the character tab - drag it to your bar."]
 end
 NS.WriteMacro = WriteMacro
 
 local function StatusText(extra)
   local d = DB()
-  if not d.name or d.name == "" then return "No mount set for this character." end
+  if not d.name or d.name == "" then return L["No mount set for this character."] end
   local m = FindMount(d.name)
-  if not m then return "|cffff5555Not found|r in your collected mounts." end
-  return "|cff33ff33Found:|r " .. m.name .. (extra and ("  " .. extra) or "")
+  if not m then return L["|cffff5555Not found|r in your collected mounts."] end
+  return L["|cff33ff33Found:|r %s"]:format(m.name) .. (extra and ("  " .. extra) or "")
 end
 
 local function SetMount(name)
@@ -95,11 +97,11 @@ end)
 local BF = NeutzePantry
 local function FieldOpts()
   return {
-    label = "Mount for this character - writes the character macro \"NPstMount\" (press Enter):",
+    label = L["Mount for this character - writes the character macro \"NPstMount\" (press Enter):"],
     get = function() return DB().name end,
     set = SetMount,
     status = StatusText,
-    button = "Use current mount", current = CurrentMountName, noCurrent = "Mount up first, then click this.",
+    button = L["Use current mount"], current = CurrentMountName, noCurrent = L["Mount up first, then click this."],
   }
 end
 local panel = CreateFrame("Frame")

@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.2.0 — 2026-12-01
+- New: menus, buttons and chat messages in German on a German client; every other language shows English. The texts sit in `Locales.lua`, so another language is one more block there.
+
 ## v0.1.1 — 2026-12-01
 - Fixed: the NPstMount macro can be created when you have 18 or more character macros (WoW Forever allows 30).
 - Fixed: the note in the AddOns list names the macro NPstMount, not "Mount".
