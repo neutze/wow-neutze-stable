@@ -1,6 +1,8 @@
 # Changelog
 
 ## v0.1.0 — 2026-11-30
+- Fixed: the NPstMount macro can be created when you have 18 or more character macros (WoW Forever allows 30).
+- Fixed: the note in the AddOns list names the macro NPstMount, not "Mount".
 - The old "Mount" macro is no longer renamed.
 - For WoW Forever only: the TOC lists Interface 16001 (Classic Era's 11509 is gone).
 - Sits in the **Neutze's** group and category in the AddOns list, and its page under the one **Neutze's** options entry (Options > AddOns > Neutze's).

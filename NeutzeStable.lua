@@ -56,11 +56,11 @@ local function WriteMacro()
     EditMacro(idx, MACRO, Icon(m), Body(m))
     return "Macro |cffffd200NPstMount|r updated."
   end
-  local _, perChar = GetNumMacros()
-  if perChar and perChar >= (MAX_CHARACTER_MACROS or 18) then
+  -- just try: the client knows its own cap (Forever allows 30 per character; MAX_CHARACTER_MACROS can say 18)
+  local ok, made = pcall(CreateMacro, MACRO, Icon(m), Body(m), true)
+  if not ok or not made or made == 0 then
     return "|cffff5555Character macro tab is full|r - free a slot, then press Enter again."
   end
-  CreateMacro(MACRO, Icon(m), Body(m), true)
   return "Macro |cffffd200NPstMount|r created on the character tab - drag it to your bar."
 end
 NS.WriteMacro = WriteMacro
